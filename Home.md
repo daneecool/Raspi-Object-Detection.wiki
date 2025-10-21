@@ -40,6 +40,12 @@ Ultralytics makes it easy to download and use an off-the-shelf YOLO model. These
 yolo detect predict model=yolo11n.pt
 ```
 To run the __object detection module__, run the following command to execute the program:
+Before running the __object detection module__, create and activate a virtual environment:
+```bash
+python3 -m venv raspi
+source raspi/bin/activate
+```
+Then run the following command to execute the program:
 ```bash
 python3 obj_detection.py
 ```
