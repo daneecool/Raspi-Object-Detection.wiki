@@ -49,6 +49,10 @@ Then run the following command to execute the program:
 ```bash
 python3 obj_detection.py
 ```
+To exit the virtual environment when you are done, run:
+```bash
+deactivate
+```
 The system will automatically:
 - Detect your environment (GUI/headless)
 - Load and optimize the YOLO model
