@@ -1,6 +1,6 @@
 <p align="center">
 <strong>=================================================================</strong><br>
-<strong>Test Document</strong><br><br>
+<strong>Test Document (Intel or NVIDIA)</strong><br><br>
 <strong>Date:</strong> 10/2025<br><br>
 <strong>Moderator:</strong> Daniel.J.Q.Goh<br>
 <strong>=================================================================</strong>
@@ -10,7 +10,7 @@
 
 ---
 
-## Real-Time People Detection System for Raspberry Pi
+## Real-Time People Detection System for Intel
 
 ### Document Information
 - **Project**: Real-Time People Detection System
