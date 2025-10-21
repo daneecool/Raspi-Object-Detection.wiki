@@ -33,6 +33,9 @@ pip install ultralytics opencv-python numpy
 
 ### 1. **Simple Run**
 Ultralytics makes it easy to download and use an off-the-shelf YOLO model. These models are trained on the COCO dataset and can detect 80 common objects, such as “person”, “car”, “chair”, and so on. To download a __YOLO11n__ detection model, issue:
+
+!!! / This part is optional if yolo11n.pt cannot be downloaded.
+
 ```bash
 yolo detect predict model=yolo11n.pt
 ```
